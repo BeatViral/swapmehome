@@ -1,0 +1,1278 @@
+# SwapMeHome — Full Product Build Brief
+
+## Product Name
+
+**SwapMeHome**
+
+## Core Promise
+
+**Enter your current home, what you owe, and where you want to move. SwapMeHome estimates your home power and shows realistic move options — cash-out moves, even-value moves, safer suburb moves, and upgrade paths.**
+
+This is not a normal listings site.
+
+Domain/realestate.com.au answer:
+
+> “What homes are for sale?”
+
+SwapMeHome answers:
+
+> “What can my current home turn into?”
+
+---
+
+# 1. Product Positioning
+
+## Main headline
+
+**See what your current home could swap into.**
+
+## Subheadline
+
+Enter your address, what you owe, and your move goal. SwapMeHome estimates your home power and shows realistic move options — from cash-out moves to safer suburbs and upgrade paths.
+
+## Main CTA
+
+**Show My Home Options**
+
+## Secondary CTA
+
+**See How It Works**
+
+## Product category
+
+AI-powered home move options engine.
+
+## Not a real estate portal
+
+SwapMeHome should not position itself as another Domain or REA. It uses property data to interpret listings through the user’s current home, mortgage, equity, and lifestyle goals.
+
+## Legal/positioning disclaimer
+
+SwapMeHome provides informational estimates only. It is not a formal property valuation, financial advice, mortgage advice, legal advice, or a guaranteed home swap service.
+
+---
+
+# 2. Core User Problem
+
+Homeowners often feel trapped.
+
+They ask:
+
+* Can I afford to move?
+* Is my current home enough to get me into a safer suburb?
+* Could I move cheaper and free up cash?
+* Could I upgrade?
+* Should I sell, swap, downsize, or move sideways?
+* What listings actually make sense for my situation?
+
+Current property sites make users search manually.
+
+SwapMeHome starts with the user’s current home and tells them what is realistically possible.
+
+---
+
+# 3. Killer User Flow
+
+## Flow Overview
+
+1. User lands on homepage.
+2. User enters current address.
+3. User enters mortgage owing.
+4. User selects move goal.
+5. App estimates current home value.
+6. App calculates estimated equity.
+7. App creates move bands.
+8. App searches matching listings.
+9. App classifies listings into move types.
+10. User sees a beautiful options report.
+11. User can create account to save report, shortlist homes, and receive alerts.
+
+---
+
+# 4. No-Signup First Experience
+
+Do not force signup before showing value.
+
+## Homepage input module
+
+Fields:
+
+* Current address
+* Mortgage owing
+* Move goal
+* Target areas/suburbs
+* Optional bedrooms needed
+* Optional minimum land/space
+* Optional lifestyle priorities
+
+Move goal options:
+
+* Cash out
+* Move to safer suburb
+* Lower my mortgage
+* Even-value move
+* Upgrade
+* Better schools
+* Closer to family
+* Coastal/lifestyle move
+
+CTA:
+
+**Show My Options**
+
+## After submit
+
+Show an instant preview:
+
+* Current home estimate
+* Mortgage owing
+* Estimated equity
+* Conservative move power
+* Four move paths
+* Three teaser listing/suburb options
+
+Then ask for signup only when the user clicks:
+
+* View full report
+* Save report
+* Save listing
+* Get alerts
+* Download PDF
+* Compare more homes
+
+---
+
+# 5. Signup Experience
+
+Signup should unlock:
+
+* Full report
+* Saved homes
+* Shortlist
+* Alerts
+* Full suburb analysis
+* Email report
+* PDF report
+* Returning dashboard
+
+Auth options:
+
+* Email/password
+* Magic link
+* Google login
+
+Recommended stack:
+
+* Supabase Auth
+* Supabase Postgres
+* Row Level Security enabled
+
+---
+
+# 6. Visual Design Direction
+
+## Look and feel
+
+Glossy, premium, modern, trustworthy, Australian property-tech feel.
+
+Design should feel like:
+
+* high-end fintech
+* luxury real estate dashboard
+* AI-powered decision engine
+* clean, calm, expensive, credible
+
+## Colour palette
+
+Primary:
+
+* Deep navy / charcoal: `#08111F`
+* Electric blue: `#2563EB`
+* Emerald green: `#10B981`
+* Soft cyan: `#67E8F9`
+* Warm white: `#F8FAFC`
+* Card glass: white with transparency
+
+Use gradients:
+
+* navy to blue
+* blue to cyan
+* emerald accent for positive cash-out
+* amber for caution
+* rose/red for high-cost warnings
+
+## Typography
+
+Use a modern sans-serif:
+
+* Inter
+* Manrope
+* Geist
+* Satoshi if available
+
+## UI style
+
+* Glassmorphism cards
+* Soft shadows
+* Rounded corners 24px
+* Subtle animated gradient background
+* Floating property cards
+* Dashboard-style results
+* High-contrast CTAs
+* Smooth transitions
+* Mobile-first responsive design
+
+---
+
+# 7. Landing Page Structure
+
+## Section 1 — Hero
+
+Headline:
+
+**See what your current home could swap into.**
+
+Subheadline:
+
+Enter your address, what you owe, and where you want to move. SwapMeHome estimates your home power and shows realistic move options.
+
+Hero input card:
+
+* Address
+* Mortgage owing
+* Move goal
+* Target area
+* CTA: Show My Options
+
+Right-side visual:
+
+A glossy dashboard preview showing:
+
+* Your home value: $920k
+* Mortgage owing: $520k
+* Estimated equity: $400k
+* Cash-out move: $120k possible
+* Even swap: 8 listings
+* Safer suburb: 5 matches
+* Upgrade: 3 matches
+
+## Section 2 — The Problem
+
+Title:
+
+**Property sites show homes. They don’t show what your home can do.**
+
+Cards:
+
+1. You search blindly.
+2. You don’t know your real move power.
+3. You don’t know which suburbs fit your equity.
+4. You don’t know if a cheaper move could free cash.
+5. You don’t know if an upgrade needs extra borrowing.
+
+## Section 3 — The Solution
+
+Title:
+
+**SwapMeHome starts with your home.**
+
+Three steps:
+
+1. Enter your address and mortgage.
+2. We estimate your home power.
+3. We show realistic move options.
+
+## Section 4 — Option Types
+
+Four glossy cards:
+
+### Cash-Out Move
+
+Move into a cheaper home and potentially release cash.
+
+### Even-Value Move
+
+Move into a similar-value home without massively increasing debt.
+
+### Safer Suburb Move
+
+Find suburbs that may better fit your safety/lifestyle goals.
+
+### Upgrade Move
+
+See what it may take to move into a higher-value home.
+
+## Section 5 — Example Report
+
+Show sample report:
+
+Current home:
+
+* Estimated value: $900k–$950k
+* Mortgage owing: $520k
+* Estimated equity: $380k–$430k
+
+Options:
+
+* Cash-out band: $600k–$780k
+* Even move band: $850k–$950k
+* Upgrade band: $1M–$1.2M
+
+Listing examples:
+
+* Wollongbar — cash-out candidate
+* Alstonville — even-value candidate
+* Ballina Heights — safer suburb candidate
+* East Ballina — upgrade candidate
+
+## Section 6 — How It Works
+
+1. Address lookup
+2. Price estimate
+3. Equity calculation
+4. Move band generation
+5. Listing search
+6. AI classification
+7. Options report
+
+## Section 7 — Trust and Disclaimer
+
+SwapMeHome provides estimates and educational information. It is not a lender, agent, valuer, conveyancer, or financial adviser.
+
+## Section 8 — Final CTA
+
+Headline:
+
+**Find out where your home could take you.**
+
+CTA:
+
+**Show My Home Options**
+
+---
+
+# 8. Core App Screens
+
+## Screen A — Homepage
+
+Route: `/`
+
+Contains:
+
+* Hero
+* Input form
+* How it works
+* Example dashboard
+* CTA sections
+
+## Screen B — Options Preview
+
+Route: `/preview`
+
+Shown before signup.
+
+Displays:
+
+* Home estimate
+* Mortgage owing
+* Estimated equity
+* Move power range
+* 4 move type cards
+* 3 teaser options
+* Signup CTA
+
+## Screen C — Signup/Login
+
+Route: `/auth`
+
+Use Supabase Auth.
+
+## Screen D — Dashboard
+
+Route: `/dashboard`
+
+Displays:
+
+* User’s saved home
+* Latest valuation
+* Saved reports
+* Saved listings
+* Alerts
+* Recent matching options
+
+## Screen E — Full Report
+
+Route: `/report/[id]`
+
+Displays:
+
+* Current home power
+* Equity
+* Move paths
+* Matching listings
+* Suburb comparison
+* Cost assumptions
+* Risk warnings
+* Save/download/share options
+
+## Screen F — Listing Analysis
+
+Route: `/listing/[id]`
+
+Displays:
+
+* Listing details
+* Move type
+* Match score
+* Cash-out estimate
+* Extra borrowing estimate
+* Suburb fit
+* Pros/cons
+* Save to shortlist
+
+## Screen G — Alerts
+
+Route: `/alerts`
+
+User can set:
+
+* Target suburbs
+* Price range
+* Move type
+* Frequency
+* Email alerts on/off
+
+---
+
+# 9. Core Calculations
+
+## Estimated equity
+
+`estimated_equity = estimated_home_value - mortgage_owing`
+
+Use low/mid/high values:
+
+* low estimate
+* mid estimate
+* high estimate
+
+## Conservative equity
+
+`conservative_equity = low_estimated_home_value - mortgage_owing`
+
+## Move bands
+
+If current home mid estimate is `H`:
+
+### Cash-out band
+
+Target homes below current home value.
+
+Example:
+
+* low: `H * 0.60`
+* high: `H * 0.85`
+
+### Even-value band
+
+Similar value.
+
+Example:
+
+* low: `H * 0.90`
+* high: `H * 1.05`
+
+### Upgrade band
+
+Higher value.
+
+Example:
+
+* low: `H * 1.05`
+* high: `H * 1.30`
+
+### Safer suburb band
+
+Depends on user goals and target suburbs. Use same bands but prioritise suburb fit.
+
+## Rough move costs
+
+Include assumptions:
+
+* selling agent fees
+* legal/conveyancing
+* stamp duty
+* moving costs
+* buffer
+
+These should be configurable.
+
+Never claim exact numbers. Use ranges.
+
+## Cash-out estimate
+
+`gross_difference = current_home_estimate - target_property_price`
+
+`estimated_cash_left = gross_difference - estimated_transaction_costs`
+
+## Extra needed
+
+`extra_needed = target_property_price - current_home_estimate + estimated_transaction_costs`
+
+If negative, treat as possible cash-out.
+
+---
+
+# 10. Listing Classification Logic
+
+Each listing should receive:
+
+* move type
+* cash-out estimate
+* extra needed estimate
+* match score
+* reason summary
+* warning summary
+
+## Move types
+
+### Cash-Out Candidate
+
+If target listing price is significantly below current home estimate.
+
+### Even-Value Candidate
+
+If target listing price is close to current home estimate.
+
+### Upgrade Candidate
+
+If target listing price is above current home estimate.
+
+### Safer Suburb Candidate
+
+If target suburb matches user’s safety/lifestyle preference and price is within reachable band.
+
+### Stretch Candidate
+
+If target price is above likely move power.
+
+### Poor Fit
+
+If price, location, or goal mismatch is too high.
+
+## Match score
+
+0–100 score based on:
+
+* price fit
+* suburb fit
+* user goal fit
+* bedrooms/bathrooms fit
+* lifestyle fit
+* school/safety fit if available
+* cash-out/upgrade feasibility
+
+Example weighting:
+
+* price fit: 35%
+* goal fit: 25%
+* location fit: 20%
+* property feature fit: 10%
+* lifestyle/school/safety fit: 10%
+
+---
+
+# 11. Domain API Integration
+
+Create API service wrappers. Do not call Domain directly from frontend.
+
+Use backend routes/server functions.
+
+Required packages:
+
+* Address Suggestions
+* Price Estimation
+* Agents & Listings
+* Properties & Locations
+
+Useful later:
+
+* Schools Data
+* Property Enrichment
+* Rental AVM API
+* Webhooks
+
+## Backend service structure
+
+Create:
+
+`/lib/domain/address.ts`
+
+Purpose:
+
+* search address
+* return matched property
+* return propertyId
+
+`/lib/domain/priceEstimate.ts`
+
+Purpose:
+
+* get property price estimate by propertyId
+
+`/lib/domain/listings.ts`
+
+Purpose:
+
+* search listings by suburb, price range, beds, property type
+* get listing details by listing ID
+
+`/lib/domain/locations.ts`
+
+Purpose:
+
+* get suburb/location data
+* get market/demographic data where available
+
+`/lib/domain/schools.ts`
+
+Purpose later:
+
+* get school information
+
+## Environment variables
+
+Use:
+
+`DOMAIN_CLIENT_ID`
+
+`DOMAIN_CLIENT_SECRET`
+
+`DOMAIN_API_BASE_URL`
+
+`DOMAIN_AUTH_URL`
+
+`OPENAI_API_KEY`
+
+`SUPABASE_URL`
+
+`SUPABASE_ANON_KEY`
+
+`SUPABASE_SERVICE_ROLE_KEY`
+
+Never expose server keys to browser.
+
+## API routes
+
+Create app routes:
+
+`POST /api/address/search`
+
+Input:
+
+* query
+
+Output:
+
+* matched addresses
+
+`POST /api/home/estimate`
+
+Input:
+
+* address
+* mortgageOwing
+* propertyDetails optional
+
+Output:
+
+* propertyId
+* valueLow
+* valueMid
+* valueHigh
+* equityLow
+* equityMid
+* equityHigh
+
+`POST /api/options/generate`
+
+Input:
+
+* home estimate
+* mortgage owing
+* move goal
+* target suburbs
+* bedrooms
+* filters
+
+Output:
+
+* move bands
+* matching listings
+* classified listing cards
+* report summary
+
+`POST /api/reports/save`
+
+Saves report for logged-in user.
+
+`POST /api/listings/save`
+
+Saves listing to shortlist.
+
+`POST /api/alerts/create`
+
+Creates alert.
+
+---
+
+# 12. AI Layer
+
+Use AI for explanation, not raw calculation truth.
+
+AI should:
+
+* explain results in plain English
+* summarise why each listing fits
+* identify risks
+* generate report narrative
+* generate comparison summaries
+* create action checklist
+
+AI should not invent property values. Values should come from Domain or structured calculations.
+
+## AI prompt example
+
+“You are SwapMeHome, an informational home move options assistant. Given the user’s current home estimate, mortgage owing, move goal, target suburbs, and candidate listings, explain the move options clearly. Do not provide financial advice. Do not claim guaranteed valuations. Use cautious language such as ‘may’, ‘estimate’, ‘appears’, ‘roughly’, and ‘before costs’.”
+
+---
+
+# 13. Database Schema
+
+Use Supabase Postgres.
+
+## users_profile
+
+Fields:
+
+* id uuid primary key
+* user_id uuid references auth.users
+* email text
+* full_name text
+* created_at timestamp
+* updated_at timestamp
+
+## homes
+
+Fields:
+
+* id uuid primary key
+* user_id uuid references auth.users
+* address text
+* suburb text
+* state text
+* postcode text
+* domain_property_id text
+* mortgage_owing numeric
+* bedrooms int
+* bathrooms int
+* parking int
+* land_size numeric
+* condition text
+* value_low numeric
+* value_mid numeric
+* value_high numeric
+* estimate_source text
+* created_at timestamp
+* updated_at timestamp
+
+## reports
+
+Fields:
+
+* id uuid primary key
+* user_id uuid references auth.users
+* home_id uuid references homes
+* move_goal text
+* target_suburbs text[]
+* target_bedrooms int
+* cash_out_target numeric
+* report_json jsonb
+* created_at timestamp
+
+## saved_listings
+
+Fields:
+
+* id uuid primary key
+* user_id uuid references auth.users
+* report_id uuid references reports
+* domain_listing_id text
+* listing_address text
+* suburb text
+* state text
+* postcode text
+* price_display text
+* price_estimate numeric
+* bedrooms int
+* bathrooms int
+* parking int
+* property_type text
+* listing_url text
+* image_url text
+* move_type text
+* match_score int
+* cash_out_estimate numeric
+* extra_needed_estimate numeric
+* analysis_json jsonb
+* created_at timestamp
+
+## alerts
+
+Fields:
+
+* id uuid primary key
+* user_id uuid references auth.users
+* home_id uuid references homes
+* target_suburbs text[]
+* min_price numeric
+* max_price numeric
+* move_type text
+* bedrooms int
+* active boolean
+* frequency text
+* created_at timestamp
+* updated_at timestamp
+
+## api_usage_logs
+
+Fields:
+
+* id uuid primary key
+* user_id uuid nullable
+* endpoint text
+* provider text
+* status text
+* cost_estimate numeric
+* created_at timestamp
+
+---
+
+# 14. Report UI
+
+The report should feel premium and immediately useful.
+
+## Report title
+
+**Your SwapMeHome Options Report**
+
+## Report sections
+
+### Section 1 — Your Home Power
+
+Cards:
+
+* Estimated home value
+* Mortgage owing
+* Estimated equity
+* Conservative move power
+
+### Section 2 — Your Move Paths
+
+Four big cards:
+
+1. Cash-Out Move
+2. Even-Value Move
+3. Safer Suburb Move
+4. Upgrade Move
+
+Each card shows:
+
+* target price range
+* estimated outcome
+* confidence
+* CTA to view listings
+
+### Section 3 — Best Matching Listings
+
+Listing cards show:
+
+* photo
+* suburb
+* price guide
+* bedrooms/bathrooms
+* match score
+* move type
+* possible cash left or extra needed
+* why it fits
+* CTA: Analyse
+* CTA: Save
+
+### Section 4 — Suburb Comparison
+
+Compare selected suburbs:
+
+* median price if available
+* safety/lifestyle fit
+* school fit if available
+* commute/lifestyle notes
+* price fit
+* overall fit
+
+### Section 5 — Cash-Out / Cost Estimate
+
+Show rough calculation:
+
+* current home estimate
+* target home price
+* gross difference
+* estimated costs
+* possible cash left
+* warning that figures are estimates
+
+### Section 6 — Action Checklist
+
+Steps:
+
+1. Confirm your home value with an agent/valuer.
+2. Speak with lender/broker.
+3. Shortlist realistic listings.
+4. Inspect target suburbs.
+5. Review costs.
+6. Get legal/conveyancing advice.
+7. Decide whether to sell, buy, swap, downsize, or wait.
+
+---
+
+# 15. UX Details That Make It Incredible
+
+## Use plain-English verdicts
+
+Examples:
+
+* “Strong cash-out candidate”
+* “Near-even move”
+* “Stretch upgrade”
+* “Good safer-suburb fit”
+* “Likely too expensive”
+* “Lower-debt opportunity”
+
+## Use emotional language carefully
+
+Examples:
+
+* “This could reduce mortgage pressure.”
+* “This may give you more cash buffer.”
+* “This appears to be a lifestyle upgrade, but it may require more borrowing.”
+* “This looks financially comfortable compared with your current home estimate.”
+
+## Use confidence labels
+
+* High confidence
+* Medium confidence
+* Low confidence
+
+## Use warnings
+
+Warn when:
+
+* listing has no price
+* price guide is missing
+* target property is a stretch
+* estimate range is wide
+* transaction costs may reduce cash left
+* user may need lender approval
+
+## Save everything useful
+
+* reports
+* listings
+* target suburbs
+* alerts
+* user goals
+
+---
+
+# 16. Pricing / Monetisation
+
+## Free
+
+* home power preview
+* 3 options
+* limited listings
+* basic report
+
+## Free account
+
+* save report
+* save listings
+* view more options
+* alerts
+
+## Premium report
+
+Price: $19–$49
+
+Includes:
+
+* full PDF
+* detailed suburb comparison
+* cost estimate
+* AI summary
+* action checklist
+
+## Partner monetisation
+
+Later:
+
+* mortgage broker referral
+* buyer agent referral
+* conveyancer referral
+* removalist referral
+* insurance referral
+
+---
+
+# 17. Important Compliance Language
+
+Every page footer should include:
+
+“SwapMeHome provides general informational estimates only. It is not financial advice, property valuation advice, mortgage advice, legal advice, or a guarantee of sale, purchase, or swap outcome. Always seek advice from licensed professionals before making property or financial decisions.”
+
+On valuation sections:
+
+“Estimate only. Not a formal valuation.”
+
+On cash-out sections:
+
+“Before transaction costs, taxes, fees, lender approval, and final negotiated prices.”
+
+On listing sections:
+
+“Listing data and price guides may change. Confirm details with the listing agent or source platform.”
+
+---
+
+# 18. Recommended Tech Stack
+
+Use:
+
+* Next.js App Router
+* TypeScript
+* Tailwind CSS
+* Framer Motion
+* Supabase Auth
+* Supabase Postgres
+* Supabase Row Level Security
+* Domain API wrappers
+* OpenAI API for report explanations
+* Zod for validation
+* React Hook Form
+* Recharts for charts
+* Resend for emails later
+* Stripe for premium reports later
+
+---
+
+# 19. Build Priorities
+
+## MVP 1
+
+Build:
+
+* landing page
+* no-signup input form
+* fake/mock Domain responses first
+* home estimate UI
+* move band calculator
+* option cards
+* sample listing cards
+* signup gate
+* Supabase auth
+* saved report structure
+
+## MVP 2
+
+Add real Domain API:
+
+* address suggestions
+* price estimate
+* listings search
+* listing details
+* location data
+
+## MVP 3
+
+Add:
+
+* saved listings
+* alerts
+* email report
+* PDF export
+* premium report payment
+
+---
+
+# 20. Initial Mock Data
+
+Use mock examples until real API is wired.
+
+Current home:
+
+* address: 12 Example Street, Goonellabah NSW
+* estimated value low: 880000
+* estimated value mid: 920000
+* estimated value high: 950000
+* mortgage owing: 520000
+* equity mid: 400000
+
+Candidate listings:
+
+1. Wollongbar
+
+   * price: 740000
+   * beds: 4
+   * baths: 2
+   * move type: Cash-Out Candidate
+   * cash left estimate: 120000
+   * match score: 91
+
+2. Alstonville
+
+   * price: 890000
+   * beds: 3
+   * baths: 2
+   * move type: Even-Value Candidate
+   * match score: 88
+
+3. Ballina Heights
+
+   * price: 980000
+   * beds: 4
+   * baths: 2
+   * move type: Safer Suburb Candidate
+   * extra needed estimate: 80000
+   * match score: 84
+
+4. East Ballina
+
+   * price: 1150000
+   * beds: 4
+   * baths: 2
+   * move type: Upgrade Candidate
+   * extra needed estimate: 260000
+   * match score: 76
+
+---
+
+# 21. Core Components To Build
+
+Create reusable components:
+
+* `HeroSection`
+* `HomeOptionsForm`
+* `GlassCard`
+* `HomePowerCard`
+* `MovePathCard`
+* `ListingMatchCard`
+* `ReportSummary`
+* `SuburbComparisonTable`
+* `CashOutCalculator`
+* `SignupGate`
+* `DashboardShell`
+* `SavedListingCard`
+* `AlertForm`
+* `DisclaimerBanner`
+* `LoadingAnalysisState`
+
+---
+
+# 22. App Routes
+
+Use these routes:
+
+* `/`
+* `/preview`
+* `/auth`
+* `/dashboard`
+* `/report/[id]`
+* `/listing/[id]`
+* `/alerts`
+* `/pricing`
+* `/legal/disclaimer`
+* `/legal/privacy`
+* `/legal/terms`
+
+---
+
+# 23. Build Style Requirements
+
+The UI must look finished, not like a plain prototype.
+
+Use:
+
+* sticky top nav
+* glossy hero
+* animated cards
+* gradient background
+* dashboard preview mockup
+* responsive design
+* loading states
+* empty states
+* error states
+* beautiful result cards
+* clear CTAs
+* mobile-first layouts
+
+Use Framer Motion for:
+
+* hero card entrance
+* report card fade-in
+* loading analysis animation
+* option card hover effects
+
+---
+
+# 24. Main Product Copy
+
+## Hero
+
+**See what your current home could swap into.**
+
+Enter your address, what you owe, and where you want to move. SwapMeHome estimates your home power and shows realistic move options.
+
+CTA:
+
+**Show My Home Options**
+
+## Problem
+
+**You shouldn’t have to guess your next move.**
+
+Most property sites start with listings. SwapMeHome starts with your home, your mortgage, and your goals.
+
+## Solution
+
+**Your home is your move power.**
+
+SwapMeHome estimates what your current home could unlock — cheaper homes with cash left over, similar-value moves, safer suburbs, or upgrade paths.
+
+## Report CTA
+
+**Unlock your full SwapMeHome report.**
+
+Create a free account to save your report, shortlist homes, and get notified when new matching options appear.
+
+---
+
+# 25. Final Build Instruction To Codex
+
+Build the full SwapMeHome MVP using Next.js, TypeScript, Tailwind CSS, Framer Motion, Supabase, and mocked Domain API data first.
+
+The first version should be visually polished and functional with mock data. It should include landing page, input form, preview report, move path cards, listing match cards, signup gate, dashboard shell, saved report UI, and database schema placeholders.
+
+Structure the code cleanly so Domain API wrappers can later replace mock data without rewriting the UI.
+
+The experience must deliver one clear magic moment:
+
+**User enters address + mortgage owing → SwapMeHome shows what their current home could realistically move them into.**

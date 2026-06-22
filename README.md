@@ -11,6 +11,12 @@ pnpm install
 pnpm dev
 ```
 
+## Live Site
+
+GitHub Pages deploys from `main` to:
+
+https://beatviral.github.io/swapmehome/
+
 ## Main Routes
 
 - `/` landing and no-signup input experience

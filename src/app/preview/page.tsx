@@ -8,11 +8,8 @@ import { SignupGate } from "@/components/SignupGate";
 import { SuburbComparisonTable } from "@/components/SuburbComparisonTable";
 import { generateMockReport } from "@/lib/report";
 
-type SearchParams = Record<string, string | string[] | undefined>;
-
-export default async function PreviewPage({ searchParams }: { searchParams: Promise<SearchParams> }) {
-  const params = await searchParams;
-  const report = generateMockReport(params);
+export default function PreviewPage() {
+  const report = generateMockReport();
   const cashOutListing = report.listings.find((listing) => listing.cashOutEstimate) ?? report.listings[0];
 
   return (

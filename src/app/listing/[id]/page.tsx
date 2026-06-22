@@ -5,7 +5,12 @@ import { CashOutCalculator } from "@/components/CashOutCalculator";
 import { DisclaimerBanner } from "@/components/DisclaimerBanner";
 import { ListingMatchCard } from "@/components/ListingMatchCard";
 import { currency } from "@/lib/calculations";
+import { baseListings } from "@/lib/mock-data";
 import { generateMockReport } from "@/lib/report";
+
+export function generateStaticParams() {
+  return baseListings.map((listing) => ({ id: listing.id }));
+}
 
 export default async function ListingPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;

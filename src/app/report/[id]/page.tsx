@@ -7,6 +7,10 @@ import { ReportSummary } from "@/components/ReportSummary";
 import { SuburbComparisonTable } from "@/components/SuburbComparisonTable";
 import { generateMockReport } from "@/lib/report";
 
+export function generateStaticParams() {
+  return [{ id: "demo-report" }];
+}
+
 export default async function ReportPage({ params }: { params: Promise<{ id: string }> }) {
   await params;
   const report = generateMockReport();

@@ -1,4 +1,18 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {};
+const isGithubPages = process.env.GITHUB_PAGES === "true";
+
+const nextConfig = {
+  ...(isGithubPages
+    ? {
+        output: "export",
+        basePath: "/swapmehome",
+        assetPrefix: "/swapmehome/",
+        trailingSlash: true
+      }
+    : {}),
+  images: {
+    unoptimized: true
+  }
+};
 
 export default nextConfig;

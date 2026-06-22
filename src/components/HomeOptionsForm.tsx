@@ -59,7 +59,8 @@ export function HomeOptionsForm({ compact = false }: { compact?: boolean }) {
     if (values.bedrooms) params.set("bedrooms", values.bedrooms);
     if (values.lifestylePriorities) params.set("lifestylePriorities", values.lifestylePriorities);
 
-    window.location.assign(`/preview?${params.toString()}`);
+    const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+    window.location.assign(`${basePath}/preview/?${params.toString()}`);
   }
 
   return (

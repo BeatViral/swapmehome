@@ -87,7 +87,7 @@ export function HomeOptionsForm({ compact = false, mode = "full" }: { compact?: 
         <label className="space-y-2">
           <span className="text-sm font-semibold text-ink/72">Where do you want to move?</span>
           <span className="field-shell">
-            <MapPin className="h-5 w-5 shrink-0 text-sea" aria-hidden="true" />
+            <MapPin className="h-5 w-5 shrink-0 text-coral" aria-hidden="true" />
             <input {...register("targetSuburbs")} placeholder="Suburb, region, or area" />
           </span>
         </label>
@@ -129,7 +129,7 @@ export function HomeOptionsForm({ compact = false, mode = "full" }: { compact?: 
 
       <button
         type="submit"
-        className="focus-ring inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-lg bg-blue px-5 py-2.5 text-base font-semibold text-white shadow-lift transition hover:bg-ink disabled:cursor-wait disabled:opacity-75 sm:min-h-[52px] sm:py-3"
+        className="focus-ring inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-blue via-sea to-green px-5 py-2.5 text-base font-semibold text-white shadow-lift transition hover:scale-[1.01] disabled:cursor-wait disabled:opacity-75 sm:min-h-[52px] sm:py-3"
         disabled={isNavigating}
       >
         {isNavigating ? <Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" /> : <ArrowRight className="h-5 w-5" aria-hidden="true" />}

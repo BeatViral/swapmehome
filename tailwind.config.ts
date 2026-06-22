@@ -11,16 +11,20 @@ const config: Config = {
       colors: {
         ink: "#08111F",
         graphite: "#172033",
-        mist: "#F8FAFC",
-        sea: "#67E8F9",
+        mist: "#F7FBFF",
+        sea: "#06B6D4",
         blue: "#2563EB",
         green: "#10B981",
-        gold: "#F59E0B",
-        rose: "#F43F5E"
+        gold: "#FBBF24",
+        rose: "#F43F5E",
+        coral: "#FF5C7A",
+        violet: "#7C3AED",
+        lime: "#84CC16"
       },
       boxShadow: {
         soft: "0 18px 60px rgba(8, 17, 31, 0.14)",
-        lift: "0 12px 35px rgba(37, 99, 235, 0.22)"
+        glow: "0 26px 80px rgba(6, 182, 212, 0.22)",
+        lift: "0 14px 36px rgba(37, 99, 235, 0.28)"
       },
       fontFamily: {
         sans: ["Inter", "Manrope", "Geist", "system-ui", "sans-serif"]

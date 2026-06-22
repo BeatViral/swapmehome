@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { ArrowRight, Banknote, BedDouble, Home, Loader2, MapPin, Sparkles } from "lucide-react";
+import { ArrowRight, Banknote, Home, Loader2, MapPin, Sparkles } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 import { goalOptions } from "@/lib/mock-data";
@@ -28,15 +28,15 @@ const formSchema = z.object({
 type FormValues = z.infer<typeof formSchema>;
 
 const defaults: FormValues = {
-  address: "12 Example Street, Goonellabah NSW",
-  mortgageOwing: "520000",
+  address: "",
+  mortgageOwing: "",
   moveGoal: "cash-out",
-  targetSuburbs: "Wollongbar, Alstonville, Ballina Heights",
-  bedrooms: "3",
-  lifestylePriorities: "Lower debt, quieter streets, family space"
+  targetSuburbs: "",
+  bedrooms: "",
+  lifestylePriorities: ""
 };
 
-export function HomeOptionsForm({ compact = false }: { compact?: boolean }) {
+export function HomeOptionsForm({ compact = false, mode = "full" }: { compact?: boolean; mode?: "simple" | "full" }) {
   const [isNavigating, setIsNavigating] = useState(false);
   const {
     register,
@@ -64,13 +64,13 @@ export function HomeOptionsForm({ compact = false }: { compact?: boolean }) {
   }
 
   return (
-    <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
+    <form onSubmit={handleSubmit(onSubmit)} className="space-y-3 sm:space-y-4">
       <div className={compact ? "grid gap-4 lg:grid-cols-2" : "grid gap-4"}>
         <label className="space-y-2">
           <span className="text-sm font-semibold text-ink/72">Current address</span>
           <span className="field-shell">
             <Home className="h-5 w-5 shrink-0 text-blue" aria-hidden="true" />
-            <input {...register("address")} placeholder="12 Example Street, Goonellabah NSW" />
+            <input {...register("address")} placeholder="Start typing your current address" />
           </span>
           {errors.address && <span className="text-sm text-rose">{errors.address.message}</span>}
         </label>
@@ -85,7 +85,15 @@ export function HomeOptionsForm({ compact = false }: { compact?: boolean }) {
         </label>
 
         <label className="space-y-2">
-          <span className="text-sm font-semibold text-ink/72">Move goal</span>
+          <span className="text-sm font-semibold text-ink/72">Where do you want to move?</span>
+          <span className="field-shell">
+            <MapPin className="h-5 w-5 shrink-0 text-sea" aria-hidden="true" />
+            <input {...register("targetSuburbs")} placeholder="Suburb, region, or area" />
+          </span>
+        </label>
+
+        <label className="space-y-2">
+          <span className="text-sm font-semibold text-ink/72">Main goal</span>
           <span className="field-shell">
             <Sparkles className="h-5 w-5 shrink-0 text-gold" aria-hidden="true" />
             <select {...register("moveGoal")}>
@@ -98,34 +106,30 @@ export function HomeOptionsForm({ compact = false }: { compact?: boolean }) {
           </span>
         </label>
 
-        <label className="space-y-2">
-          <span className="text-sm font-semibold text-ink/72">Target areas</span>
-          <span className="field-shell">
-            <MapPin className="h-5 w-5 shrink-0 text-sea" aria-hidden="true" />
-            <input {...register("targetSuburbs")} placeholder="Wollongbar, Alstonville, Ballina Heights" />
-          </span>
-        </label>
+        {mode === "full" && (
+          <>
+            <label className="space-y-2">
+              <span className="text-sm font-semibold text-ink/72">Bedrooms needed</span>
+              <span className="field-shell">
+                <Home className="h-5 w-5 shrink-0 text-ink/60" aria-hidden="true" />
+                <input {...register("bedrooms")} inputMode="numeric" placeholder="3" />
+              </span>
+            </label>
 
-        <label className="space-y-2">
-          <span className="text-sm font-semibold text-ink/72">Bedrooms needed</span>
-          <span className="field-shell">
-            <BedDouble className="h-5 w-5 shrink-0 text-ink/60" aria-hidden="true" />
-            <input {...register("bedrooms")} inputMode="numeric" placeholder="3" />
-          </span>
-        </label>
-
-        <label className="space-y-2">
-          <span className="text-sm font-semibold text-ink/72">Lifestyle priorities</span>
-          <span className="field-shell">
-            <Sparkles className="h-5 w-5 shrink-0 text-green" aria-hidden="true" />
-            <input {...register("lifestylePriorities")} placeholder="Lower debt, better schools, family space" />
-          </span>
-        </label>
+            <label className="space-y-2">
+              <span className="text-sm font-semibold text-ink/72">Lifestyle priorities</span>
+              <span className="field-shell">
+                <Sparkles className="h-5 w-5 shrink-0 text-green" aria-hidden="true" />
+                <input {...register("lifestylePriorities")} placeholder="Lower debt, better schools, family space" />
+              </span>
+            </label>
+          </>
+        )}
       </div>
 
       <button
         type="submit"
-        className="focus-ring inline-flex min-h-[52px] w-full items-center justify-center gap-2 rounded-lg bg-blue px-5 py-3 text-base font-semibold text-white shadow-lift transition hover:bg-ink disabled:cursor-wait disabled:opacity-75"
+        className="focus-ring inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-lg bg-blue px-5 py-2.5 text-base font-semibold text-white shadow-lift transition hover:bg-ink disabled:cursor-wait disabled:opacity-75 sm:min-h-[52px] sm:py-3"
         disabled={isNavigating}
       >
         {isNavigating ? <Loader2 className="h-5 w-5 animate-spin" aria-hidden="true" /> : <ArrowRight className="h-5 w-5" aria-hidden="true" />}

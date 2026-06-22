@@ -1,56 +1,28 @@
 import Link from "next/link";
-import { ArrowRight, BrainCircuit, Calculator, Home, MapPinned, ShieldCheck } from "lucide-react";
+import { ArrowRight, Calculator, FileText, Home, ShieldCheck } from "lucide-react";
 import { AppNav } from "@/components/AppNav";
 import { DisclaimerBanner } from "@/components/DisclaimerBanner";
 import { HeroSection } from "@/components/HeroSection";
-import { ListingMatchCard } from "@/components/ListingMatchCard";
-import { MovePathCard } from "@/components/MovePathCard";
-import { generateMockReport } from "@/lib/report";
-
-const problemCards = [
-  "You search blindly.",
-  "You do not know your real move power.",
-  "You do not know which suburbs fit your equity.",
-  "You do not know if a cheaper move could free cash.",
-  "You do not know if an upgrade needs extra borrowing."
-];
 
 const steps = [
-  { title: "Enter your home", icon: Home, copy: "Address, mortgage owing, move goal, and target areas." },
-  { title: "Estimate move power", icon: Calculator, copy: "Home value range, equity range, and conservative move power." },
-  { title: "Classify options", icon: BrainCircuit, copy: "Mock listings sorted into cash-out, even, safer-suburb, and upgrade paths." }
+  { title: "Enter your home", icon: Home, copy: "Start with your current address, mortgage owing, and the place you would rather live." },
+  { title: "See your home power", icon: Calculator, copy: "Get a simple value range, mortgage view, and estimated equity range." },
+  { title: "Compare move paths", icon: FileText, copy: "Review cash-out, even-value, safer suburb, and upgrade options before looking at homes." }
 ];
 
 export default function HomePage() {
-  const report = generateMockReport();
-
   return (
     <>
       <AppNav />
       <main>
         <HeroSection />
 
-        <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-          <div className="grid gap-8 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
-            <div>
-              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-blue">The problem</p>
-              <h2 className="mt-3 text-3xl font-semibold tracking-normal text-ink">You should not have to guess your next move.</h2>
-              <p className="mt-4 text-base leading-7 text-ink/66">
-                Most property sites start with listings. SwapMeHome starts with your home, your mortgage, and your goals.
-              </p>
-            </div>
-            <div className="grid gap-3 sm:grid-cols-2">
-              {problemCards.map((card) => (
-                <div key={card} className="rounded-lg border border-ink/10 bg-white p-4 shadow-sm">
-                  <p className="text-sm font-semibold text-ink">{card}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
         <section className="bg-white/68 py-12">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div className="mb-6">
+              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-blue">How it works</p>
+              <h2 className="mt-3 text-3xl font-semibold tracking-normal text-ink">Start with the home you already own.</h2>
+            </div>
             <div className="grid gap-4 md:grid-cols-3">
               {steps.map((step) => {
                 const Icon = step.icon;
@@ -68,37 +40,43 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+          <div className="grid gap-8 lg:grid-cols-[0.82fr_1.18fr] lg:items-start">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-blue">Move paths</p>
-              <h2 className="mt-3 text-3xl font-semibold tracking-normal text-ink">Your home is your move power.</h2>
+              <p className="text-sm font-semibold uppercase tracking-[0.18em] text-blue">Example report</p>
+              <h2 className="mt-3 text-3xl font-semibold tracking-normal text-ink">Simple first, detailed only when useful.</h2>
+              <p className="mt-4 text-base leading-7 text-ink/66">
+                SwapMeHome starts with a plain result: estimated value, mortgage owing, and estimated equity. Then it
+                explains the move paths before showing matching homes.
+              </p>
             </div>
-            <Link href="/preview" className="inline-flex items-center gap-2 text-sm font-semibold text-blue hover:text-ink">
-              Open preview report
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </div>
-          <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-            {report.moveBands.map((band) => (
-              <MovePathCard key={band.id} band={band} />
-            ))}
-          </div>
-        </section>
-
-        <section className="bg-ink py-12 text-white">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-              <div>
-                <p className="text-sm font-semibold uppercase tracking-[0.18em] text-sea">Example matches</p>
-                <h2 className="mt-3 text-3xl font-semibold tracking-normal">Listings interpreted through your current home.</h2>
+            <div className="rounded-lg border border-ink/10 bg-white p-5 shadow-sm">
+              <h3 className="text-xl font-semibold text-ink">Your Home Power</h3>
+              <div className="mt-4 overflow-hidden rounded-lg border border-ink/10">
+                <table className="min-w-full text-left text-sm">
+                  <tbody className="divide-y divide-ink/10">
+                    <tr>
+                      <td className="bg-mist px-4 py-3 font-semibold text-ink/66">Estimated value</td>
+                      <td className="px-4 py-3 font-semibold text-ink">$880k-$950k</td>
+                    </tr>
+                    <tr>
+                      <td className="bg-mist px-4 py-3 font-semibold text-ink/66">Mortgage owing</td>
+                      <td className="px-4 py-3 font-semibold text-ink">$520k</td>
+                    </tr>
+                    <tr>
+                      <td className="bg-mist px-4 py-3 font-semibold text-ink/66">Estimated equity</td>
+                      <td className="px-4 py-3 font-semibold text-ink">$360k-$430k</td>
+                    </tr>
+                  </tbody>
+                </table>
               </div>
-              <MapPinned className="hidden h-10 w-10 text-sea sm:block" aria-hidden="true" />
-            </div>
-            <div className="mt-6 grid gap-5 lg:grid-cols-3">
-              {report.listings.slice(0, 3).map((listing) => (
-                <ListingMatchCard key={listing.id} listing={listing} />
-              ))}
+              <div className="mt-5 grid gap-3 sm:grid-cols-2">
+                {["Cash-out move", "Even-value move", "Safer suburb move", "Upgrade move"].map((option) => (
+                  <div key={option} className="rounded-lg border border-ink/10 bg-mist px-4 py-3 text-sm font-semibold text-ink">
+                    {option}
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </section>
@@ -107,7 +85,7 @@ export default function HomePage() {
           <div className="rounded-lg border border-ink/10 bg-white p-6 shadow-sm sm:p-8 lg:flex lg:items-center lg:justify-between lg:gap-8">
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.18em] text-green">Ready</p>
-              <h2 className="mt-3 text-3xl font-semibold tracking-normal text-ink">Find out where your home could take you.</h2>
+              <h2 className="mt-3 text-3xl font-semibold tracking-normal text-ink">See what your current home could turn into.</h2>
             </div>
             <Link href="/preview" className="mt-6 inline-flex items-center gap-2 rounded-lg bg-blue px-5 py-3 font-semibold text-white shadow-lift hover:bg-ink lg:mt-0">
               Show My Home Options

@@ -1,11 +1,5 @@
 import Link from "next/link";
-import { Bell, FileText, Home, LayoutDashboard, Sparkles } from "lucide-react";
-
-const navItems = [
-  { href: "/preview", label: "Preview", icon: FileText },
-  { href: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
-  { href: "/alerts", label: "Alerts", icon: Bell }
-];
+import { Home, Sparkles } from "lucide-react";
 
 export function AppNav() {
   return (
@@ -21,28 +15,12 @@ export function AppNav() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-1 rounded-lg border border-ink/10 bg-white/70 p-1 md:flex">
-          {navItems.map((item) => {
-            const Icon = item.icon;
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="focus-ring flex items-center gap-2 rounded-md px-3 py-2 text-sm font-medium text-ink/70 transition hover:bg-ink hover:text-white"
-              >
-                <Icon className="h-4 w-4" aria-hidden="true" />
-                {item.label}
-              </Link>
-            );
-          })}
-        </nav>
-
         <Link
-          href="/preview"
+          href="/#options-form"
           className="focus-ring inline-flex shrink-0 items-center gap-2 rounded-lg bg-blue px-4 py-2.5 text-sm font-semibold text-white shadow-lift transition hover:bg-ink"
         >
           <Sparkles className="h-4 w-4" aria-hidden="true" />
-          Show Options
+          Show My Options
         </Link>
       </div>
     </header>

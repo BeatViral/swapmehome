@@ -1,6 +1,6 @@
 # SwapMeHome MVP
 
-SwapMeHome is an AI-powered home move options engine. This MVP uses mocked Domain-style data to show the core magic moment:
+SwapMeHome is a home move options engine that shows what your current home could turn into. This MVP uses mocked Domain-style data to show the core magic moment:
 
 Current home + mortgage owing + move goal -> realistic cash-out, even-value, safer-suburb, and upgrade paths.
 

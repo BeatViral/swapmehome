@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "SwapMeHome",
-  description: "Estimate what your current home could realistically move you into."
+  description: "Home move options engine that shows what your current home could turn into."
 };
 
 export default function RootLayout({
